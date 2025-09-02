@@ -1,0 +1,146 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #a1aaaa, #eea4a4);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+  color: #333;
+}
+.wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px; /* space between the two boxes */
+}
+
+
+
+.container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 70%;
+  max-width: 100%;
+  
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #007bff;
+}
+
+/* Add Task Form */
+.add-form {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.add-form input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: 0.2s;
+  font-size: 14px;
+}
+
+.add-form input:focus {
+  border-color: #007bff;
+}
+
+.add-form button {
+  margin-left: 10px;
+  padding: 10px 18px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+
+.add-form button:hover {
+  background: #b10dce;
+}
+
+/* Task List */
+ul {
+  list-style: none;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: transform 0.2s ease, background 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+  background: #eef3f7;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: #888;
+  background: #e6f4ea;
+}
+
+/* Action buttons */
+.actions a {
+  margin-left: 10px;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+.actions a:hover {
+  opacity: 0.8;
+}
+
+.actions a[href*="done"] {
+  background: #28a745;
+  color: #fff;
+}
+
+.actions a[href*="undone"] {
+  background: #ffc107;
+  color: #000;
+}
+
+.actions a[href*="delete"] {
+  background: #dc3545;
+  color: #fff;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

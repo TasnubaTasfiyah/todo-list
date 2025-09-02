@@ -1,0 +1,8 @@
+CREATE DATABASE taskPlan_db;
+USE taskPlan_db;
+
+CREATE TABLE tasks (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  title VARCHAR(255) NOT NULL,
+  status TINYINT(1) DEFAULT 0
+);
